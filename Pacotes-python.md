@@ -310,7 +310,7 @@ graph TD
 ### **Compatibilidade Python**
 - **Versão mínima**: Python 3.8+
 - **Recomendada**: Python 3.11+
-- **Testada em**: Ubuntu 22.04, Windows 11, macOS Ventura
+- **Testada em**: Ubuntu 22.04
 
 ### **Dependências Críticas**
 1. **Ollama**: Requer servidor Ollama rodando separadamente
